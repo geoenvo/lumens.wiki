@@ -1,9 +1,9 @@
-Last update: 20151119
+Last update: 20151126
 
 * Install Git: Git-2.6.3-64-bit.exe (https://git-scm.com/downloads)
 * Install latest LUMENS QGIS: LUMENS_Setup_Full.exe
 * Install R: R-3.2.0-win.exe (https://cran.r-project.org/bin/windows/base/old/)
-* Make sure C:\users\Public\LUMENS\LUMENS.log file exists, create empty file if necessary
+* Make sure C:\Users\<username>\AppData\Local\Temp\LUMENS\LUMENS.log file exists, create empty file if necessary
 * Extract win-library.zip to R user library folder (D:\documents\R\win-library\3.2)
 * Set LUMENS processing R provider settings in QGIS to use R 3.2.0 (Processing => Options and configuration => Providers => R scripts)
     * Check "Activate"
